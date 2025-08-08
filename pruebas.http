@@ -1,0 +1,9 @@
+POST http://127.0.0.1:5000/api/operadores
+Content-Type: application/json
+
+{
+  "nombre": "juan"
+}
+### Eliminar operador juan
+DELETE http://127.0.0.1:5000/api/operadores/juan
+

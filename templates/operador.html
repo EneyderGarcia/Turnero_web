@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operador - {{ nombre }}</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="/static/operador.js" defer></script>
+  <style>
+    :root {
+      --color-operador: {{ color }};
+    }
+    body {
+      background-color: #f8f9fa;
+    }
+    .turno-display {
+      font-size: 5rem;
+      font-weight: bold;
+      color: var(--color-operador);
+    }
+    .btn-avanzar {
+      background-color: var(--color-operador);
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+    }
+    .btn-avanzar:hover {
+      opacity: 0.9;
+    }
+    .operador-card {
+      border-left: 5px solid var(--color-operador);
+    }
+  </style>
+</head>
+<body>
+  <div class="container py-5">
+    <div class="card operador-card shadow-sm mb-4">
+      <div class="card-body">
+        <h1 class="h4 card-title">Bienvenido/a <strong class="text-primary">{{ nombre }}</strong></h1>
+      </div>
+    </div>
+
+    <div class="text-center py-4">
+      <div class="mb-3">
+        <span class="text-muted">Turno actual:</span>
+      </div>
+      <div class="turno-display mb-4" id="turno">0</div>
+      <button onclick="avanzarTurno()" class="btn btn-avanzar btn-primary btn-lg">
+        <i class="bi bi-arrow-right-circle"></i> Avanzar Turno
+      </button>
+    </div>
+  </div>
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
